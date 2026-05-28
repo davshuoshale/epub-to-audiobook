@@ -1,0 +1,33 @@
+# Python
+__pycache__/
+*.py[cod]
+*.pyo
+*.pyd
+.Python
+*.egg-info/
+dist/
+build/
+.eggs/
+*.egg
+venv/
+.venv/
+env/
+
+# macOS
+.DS_Store
+.AppleDouble
+.LSOverride
+Icon
+._*
+.Spotlight-V100
+.Trashes
+
+# Logs
+*.log
+
+# 转换输出（不上传生成的音频和文本）
+*.mp3
+*.txt
+
+# 项目记忆（个人笔记，不纳入版本控制）
+项目记忆.md
